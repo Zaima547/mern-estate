@@ -11,6 +11,9 @@ import Listing from './pages/Listing.jsx';
 import UpdateListing from './pages/UpdateListing.jsx';
 import Search from './pages/Search';
 
+
+
+
 export default function App() {
   return (
     <BrowserRouter>
@@ -26,6 +29,7 @@ export default function App() {
           <Route path='/listing/:listingId' element={<Listing />} />
           <Route path='/update-listing/:id' element={<UpdateListing />} />
           <Route path='/search' element={<Search />} />
+            
         </Route>
       </Routes>
     </BrowserRouter>
